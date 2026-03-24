@@ -1,0 +1,388 @@
+{
+    "apps":  [
+                 {
+                     "id":  "photoshop-2025",
+                     "name":  "Adobe Photoshop 2025",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\Photoshop2025-26.8.1.8-x64-CN-Portable\\Photoshop2025-26.8.1.8-x64-CN-Portable\\Photoshop\\PhotoshopPortable.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\Photoshop2025-26.8.1.8-x64-CN-Portable\\Photoshop2025-26.8.1.8-x64-CN-Portable\\Photoshop",
+                     "args":  "",
+                     "category":  "设计工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "便携版图像编辑工具",
+                     "description":  "便携封装的 Adobe Photoshop 2025，适合图像修图、合成和素材处理。\n\n常见用途：\n- 图像修饰与调色\n- 素材合成和抠图\n- UI、海报或宣传图制作",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\photoshop-2025.png"
+                 },
+                 {
+                     "id":  "ani",
+                     "name":  "Ani",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\002_ani-4.6.0-windows-x86_64\\Ani\\Ani.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\002_ani-4.6.0-windows-x86_64\\Ani",
+                     "args":  "",
+                     "category":  "开发工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "动画管理工具",
+                     "description":  "用于整理、浏览或管理动画相关资源的桌面工具。\n\n常见用途：\n- 动画资源管理\n- 本地内容整理与检索\n- 快速启动关联内容",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\ani.png"
+                 },
+                 {
+                     "id":  "aomei-partition-assistant",
+                     "name":  "AOMEI Partition Assistant",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\012_PAssist-Tech-v10.7.0-CN-Full-Portable\\AOMEIPartAssist\\PartAssistTechPortable.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\012_PAssist-Tech-v10.7.0-CN-Full-Portable\\AOMEIPartAssist",
+                     "args":  "",
+                     "category":  "系统工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "磁盘分区管理工具",
+                     "description":  "分区调整、迁移和磁盘管理工具，适合系统盘整理与数据盘维护。\n\n常见用途：\n- 调整分区大小\n- 迁移系统或分区\n- 检查磁盘布局并做基础维护",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\aomei-partition-assistant.png"
+                 },
+                 {
+                     "id":  "ccleaner",
+                     "name":  "CCleaner",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\003_CCleaner\\CCleaner.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\003_CCleaner",
+                     "args":  "",
+                     "category":  "系统工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "系统清理工具",
+                     "description":  "经典系统清理工具，用于删除临时文件、浏览器缓存和部分无用残留。\n\n常见用途：\n- 清理临时文件与缓存\n- 释放磁盘空间\n- 辅助系统维护",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\ccleaner.png"
+                 },
+                 {
+                     "id":  "cheat-engine",
+                     "name":  "Cheat Engine 7.5",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\004_Cheat Engine 7.5\\cheatengine-x86_64.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\004_Cheat Engine 7.5",
+                     "args":  "",
+                     "category":  "游戏工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "内存修改与调试工具",
+                     "description":  "面向进程内存查看、扫描与修改的高级调试工具，常见于单机游戏调试和逆向分析。\n\n常见用途：\n- 搜索进程内存值\n- 做动态调试和数据验证\n- 分析程序运行状态",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\cheat-engine.png"
+                 },
+                 {
+                     "id":  "clickrun",
+                     "name":  "ClickRun",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\015_Clickrun\\ClickRun.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\015_Clickrun",
+                     "args":  "",
+                     "category":  "自动化工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "自动连点工具",
+                     "description":  "用于模拟鼠标连续点击的简单自动化工具。\n\n常见用途：\n- 自动点击重复按钮\n- 进行简单重复操作辅助\n- 低门槛桌面自动化",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\clickrun.png"
+                 },
+                 {
+                     "id":  "clumsy",
+                     "name":  "clumsy",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\005_clumsy-0.3-win64-a\\clumsy.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\005_clumsy-0.3-win64-a",
+                     "args":  "",
+                     "category":  "网络工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "网络延迟与丢包模拟工具",
+                     "description":  "通过注入网络异常来模拟弱网环境，适合联机、同步和超时场景测试。\n\n常见用途：\n- 模拟高延迟、丢包、抖动\n- 测试重连与容错逻辑\n- 验证网络相关 UI 提示",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\clumsy.png"
+                 },
+                 {
+                     "id":  "dismpp",
+                     "name":  "Dism++",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\006_Dism++10\\Dism++x64.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\006_Dism++10",
+                     "args":  "",
+                     "category":  "系统工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "Windows 系统维护工具",
+                     "description":  "Windows 维护与优化工具，覆盖清理、功能组件、驱动与镜像相关操作。\n\n常见用途：\n- 系统清理与维护\n- 管理功能组件和驱动项\n- 辅助排查系统臃肿问题",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\dismpp.png"
+                 },
+                 {
+                     "id":  "ditto",
+                     "name":  "Ditto",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\017_Ditto\\Ditto.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\017_Ditto",
+                     "args":  "",
+                     "category":  "效率工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "剪贴板增强工具",
+                     "description":  "增强型剪贴板管理器，记录复制历史并支持快速检索和粘贴。\n\n常见用途：\n- 查看历史复制内容\n- 收藏高频片段\n- 提升文本搬运效率",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\ditto.png"
+                 },
+                 {
+                     "id":  "driver-easy",
+                     "name":  "Driver Easy",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\007_Driver Easy\\Crack\\DriverEasy.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\007_Driver Easy\\Crack",
+                     "args":  "",
+                     "category":  "系统工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "驱动管理工具",
+                     "description":  "用于检测、下载和管理硬件驱动的桌面工具。\n\n常见用途：\n- 扫描缺失或过旧驱动\n- 下载和更新驱动包\n- 做基础硬件维护",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\driver-easy.png"
+                 },
+                 {
+                     "id":  "fastcopy",
+                     "name":  "FastCopy 5.7.5",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\008_FastCopy-Pro-v5.7.5_\\Crack\\FastCopy.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\008_FastCopy-Pro-v5.7.5_\\Crack",
+                     "args":  "",
+                     "category":  "文件工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "高速文件复制工具",
+                     "description":  "高性能文件复制工具，适合大批量文件、目录镜像和跨盘迁移。\n\n常见用途：\n- 快速复制大文件或海量小文件\n- 对比同步目录\n- 迁移素材、备份数据",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\fastcopy.png"
+                 },
+                 {
+                     "id":  "godot-4-6-1",
+                     "name":  "Godot Engine 4.6.1",
+                     "exe_path":  "D:\\05_Tool\\Godot_v4.6.1-stable_win64.exe",
+                     "working_dir":  "D:\\05_Tool",
+                     "args":  "",
+                     "category":  "开发工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "05_Tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "开源游戏引擎",
+                     "description":  "用于 2D / 3D 游戏开发的开源引擎。适合做独立游戏、工具型桌面程序和原型验证。\n\n常见用途：\n- 场景编辑、脚本开发、资源打包\n- 快速导出 Windows 桌面版本\n- 适合单文件便携运行",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\godot-4-6-1.png"
+                 },
+                 {
+                     "id":  "heu-kms-activator",
+                     "name":  "HEU KMS Activator",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\009_HEU_KMS_Activator_v42.0.1_\\HEU_KMS.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\009_HEU_KMS_Activator_v42.0.1_",
+                     "args":  "",
+                     "category":  "系统工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "系统激活辅助工具",
+                     "description":  "用于处理 Windows / Office 激活相关任务的第三方工具。\n\n说明：\n- 这类工具属于敏感系统操作工具\n- 使用前建议确认来源、权限与安全风险",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\heu-kms-activator.png"
+                 },
+                 {
+                     "id":  "office-tool-plus",
+                     "name":  "Office Tool Plus",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\010_Office Tool\\Office Tool Plus.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\010_Office Tool",
+                     "args":  "",
+                     "category":  "办公工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "Office 部署与管理工具",
+                     "description":  "用于下载安装、定制组件与维护 Microsoft Office 的部署工具。\n\n常见用途：\n- 选择版本和组件安装 Office\n- 管理语言包与更新项\n- 便捷调整 Office 部署参数",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\office-tool-plus.png"
+                 },
+                 {
+                     "id":  "onekey",
+                     "name":  "Onekey 1.3.5",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\011_Onekey\\Onekey---v1.3.5.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\011_Onekey",
+                     "args":  "",
+                     "category":  "游戏工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "Steam 仓库清单下载器",
+                     "description":  "用于处理 Steam 仓库清单或相关下载任务的辅助工具。\n\n常见用途：\n- 拉取仓库清单信息\n- 辅助资源管理或整理\n- 与本地游戏资料流程配合使用",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\onekey.png"
+                 },
+                 {
+                     "id":  "qbittorrent",
+                     "name":  "qBittorrent",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\013_qBittorrent\\qbittorrent.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\013_qBittorrent",
+                     "args":  "",
+                     "category":  "下载工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "BT 下载工具",
+                     "description":  "开源 BitTorrent 客户端，无广告，适合做长期种子管理与下载任务。\n\n常见用途：\n- 种子和磁力链接下载\n- 分类管理下载任务\n- 控制上传下载规则",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\qbittorrent.png"
+                 },
+                 {
+                     "id":  "snipaste",
+                     "name":  "Snipaste",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\Snipaste-2.10.6-x64\\Snipaste.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\Snipaste-2.10.6-x64",
+                     "args":  "",
+                     "category":  "效率工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "截图贴图工具",
+                     "description":  "截图与贴图工具，强调快捷键效率和截图后的临时置顶展示。\n\n常见用途：\n- 快速截图\n- 将截图贴在桌面上参考\n- 做标注、演示和对照",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\snipaste.png"
+                 },
+                 {
+                     "id":  "sumatrapdf",
+                     "name":  "SumatraPDF 3.5.2",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\SumatraPDF-3.5.2-64.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool",
+                     "args":  "",
+                     "category":  "阅读工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "轻量 PDF 阅读器",
+                     "description":  "轻量级文档阅读器，启动快、占用低，适合便携环境下查看 PDF、电子书和常见文档格式。\n\n常见用途：\n- 阅读 PDF / EPUB / MOBI / CHM\n- 作为默认快速查看器\n- 在低资源环境下打开大文档",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\sumatrapdf.png"
+                 },
+                 {
+                     "id":  "wisecare365",
+                     "name":  "Wise Care 365",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\016_wisecare365\\WiseCare365-Pro-6.6.6.636.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\016_wisecare365",
+                     "args":  "",
+                     "category":  "系统工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "系统优化工具",
+                     "description":  "集成清理、优化、隐私处理和启动项管理的一体化系统维护工具。\n\n常见用途：\n- 清理系统垃圾\n- 优化启动与运行项\n- 做常规维护和状态检查",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\wisecare365.png"
+                 },
+                 {
+                     "id":  "wiztree",
+                     "name":  "WizTree",
+                     "exe_path":  "D:\\05_Tool\\wiztree_4.31_修改版\\WizTree\\WizTree64.exe",
+                     "working_dir":  "D:\\05_Tool\\wiztree_4.31_修改版\\WizTree",
+                     "args":  "",
+                     "category":  "文件工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "05_Tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "磁盘空间分析工具",
+                     "description":  "扫描磁盘占用并按体积快速定位大文件、重复清理目标和异常目录增长。\n\n常见用途：\n- 找出磁盘空间被谁占用\n- 排查缓存、日志、下载目录膨胀\n- 辅助做清理和归档",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\wiztree.png"
+                 },
+                 {
+                     "id":  "xdgame-library-tool",
+                     "name":  "XDGAME入库神器",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\XDGAME入库神器.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool",
+                     "args":  "",
+                     "category":  "游戏工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "游戏入库辅助工具",
+                     "description":  "用于把游戏或启动项整理进本地游戏库的辅助工具。\n\n常见用途：\n- 统一管理非平台原生游戏入口\n- 为游戏库补充自定义项目\n- 简化启动器整理流程",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\xdgame-library-tool.png"
+                 },
+                 {
+                     "id":  "xyplorer",
+                     "name":  "XYplorer",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\014_XYplorer\\XYplorer.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\014_XYplorer",
+                     "args":  "",
+                     "category":  "文件工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "标签式文件管理器",
+                     "description":  "增强型文件管理器，支持多标签、脚本、批量操作和高效检索。\n\n常见用途：\n- 多目录并行管理\n- 批量整理文件\n- 替代资源管理器进行重度文件操作",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\xyplorer.png"
+                 },
+                 {
+                     "id":  "kaixin-tv-assistant",
+                     "name":  "开心电视助手 8.1",
+                     "exe_path":  "D:\\05_Tool\\开心电视助手8.1版本By剑心\\Release\\YeStbToolNew.exe",
+                     "working_dir":  "D:\\05_Tool\\开心电视助手8.1版本By剑心\\Release",
+                     "args":  "",
+                     "category":  "设备工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "05_Tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "安卓电视设备助手",
+                     "description":  "面向安卓电视 / 盒子的管理工具，集成 ADB、投屏与常见设备操作。\n\n常见用途：\n- 安装 APK、管理应用\n- 连接设备执行 ADB 指令\n- 配合 scrcpy 做投屏或调试",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\kaixin-tv-assistant.png"
+                 },
+                 {
+                     "id":  "aliyundrive-xiaobaiyang",
+                     "name":  "阿里云盘小白羊",
+                     "exe_path":  "D:\\05_Tool\\zip-tool\\001_Alixby\\阿里云盘小白羊.exe",
+                     "working_dir":  "D:\\05_Tool\\zip-tool\\001_Alixby",
+                     "args":  "",
+                     "category":  "下载工具",
+                     "tags":  [
+                                  "手动扫描",
+                                  "zip-tool"
+                              ],
+                     "favorite":  false,
+                     "summary":  "阿里云盘第三方客户端",
+                     "description":  "第三方阿里云盘桌面客户端，强调便携和大文件传输体验。\n\n常见用途：\n- 文件上传、下载、分享管理\n- 批量传输与断点续传\n- 便携环境下访问云盘内容",
+                     "icon":  "D:\\02_workspace\\portable-hub\\data\\icons\\aliyundrive-xiaobaiyang.png"
+                 }
+             ]
+}

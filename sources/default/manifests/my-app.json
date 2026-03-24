@@ -1,0 +1,26 @@
+{
+  "id": "my-app",
+  "name": "我的应用",
+  "version": "1.0.0",
+  "description": "应用描述",
+  "homepage": "https://example.com",
+  "license": "MIT",
+  "architecture": {
+    "x64": {
+      "url": "https://example.com/app.zip",
+      "hash": ""
+    }
+  },
+  "extract_dir": "",
+  "bin": [
+    "app.exe"
+  ],
+  "env_add_path": [],
+  "shortcuts": [
+    [
+      "app.exe",
+      "我的应用"
+    ]
+  ],
+  "persist": []
+}
