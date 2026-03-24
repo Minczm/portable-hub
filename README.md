@@ -4,6 +4,10 @@ PortableHub 是一个基于 `PySide6` 的便携软件启动器，用来集中管
 
 当前仓库已经预置了一批从 `D:\05_Tool` 手动扫描后写入的工具配置，并生成了对应图标。
 
+## 界面预览
+
+![PortableHub 主界面](assets/screenshots/portablehub-main.png)
+
 ## 功能
 
 - 扫描后手动维护的本地软件列表
