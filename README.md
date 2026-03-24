@@ -6,7 +6,7 @@ PortableHub 是一个基于 `PySide6` 的便携软件启动器，用来集中管
 
 ## 界面预览
 
-![PortableHub 主界面](assets/screenshots/portablehub-main.png)
+![PortableHub 主界面](assets/screenshots/portablehub-main-20260325.png)
 
 ## 功能
 
